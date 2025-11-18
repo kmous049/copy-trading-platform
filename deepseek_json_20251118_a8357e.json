@@ -1,0 +1,20 @@
+{
+  "name": "copy-trading-platform",
+  "version": "1.0.0",
+  "description": "Plateforme de copy trading pour cryptocurrencies",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "dev": "live-server --port=3000"
+  },
+  "keywords": [
+    "copy-trading",
+    "crypto",
+    "trading",
+    "blockchain",
+    "solana",
+    "ethereum"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT"
+}
